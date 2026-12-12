@@ -21,7 +21,17 @@
 
 ![VM connection](screenshots/image3.png)
 
+**4. Network configuration**
 
+The installer shows the VM's network interface (`enp0s3`) and the IP address
+it received: `192.168.0.20/24`, assigned by my home router through DHCP.
+
+Because the adapter is in bridged mode, the VM appears on the local network
+as its own device, with its own MAC and IP. The interface type is shown as
+`eth` because VirtualBox emulates an Ethernet NIC for the VM, even though the
+host connects through Wi-Fi. 
+
+![VM connection](screenshots/image4.png)
 
 
 
