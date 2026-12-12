@@ -13,6 +13,15 @@
 
 ![Our Virtual Machine Component](screenshots/image2.png) <br>
 
+**3. Setting up the connection of the virtual machine**
+
+>The main idea of this screenshot is about creating the way our virtual machine talks to the other devices inside our private network.
+
+>We got to use a bridge to create a connection that makes possible the view of our vm with our devices so we can simulate the environment, with nat, our laptop acts as a router and the vm would connect to the internet but not with the devices inside the network
+
+![VM connection](screenshots/image3.png)
+
+
 
 
 
